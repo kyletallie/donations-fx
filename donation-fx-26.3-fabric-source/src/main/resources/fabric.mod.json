@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "donation_fx",
+	"version": "${version}",
+	"name": "Donation FX",
+	"description": "Cool client-side animations (cards, confetti, coin rain, fireworks and sounds) whenever a player pays you money on Donut SMP.",
+	"authors": [
+		"You"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/donation_fx/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.donationfx.DonationFxClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
